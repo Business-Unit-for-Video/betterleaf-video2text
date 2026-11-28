@@ -3,14 +3,28 @@
   "channel_url": "https://www.youtube.com/@betterleaf",
   "repository": "Business-Unit-for-Video/betterleaf-video2text",
   "destination": "betterleaf",
-  "generated_at": "2026-11-28 08:31:02",
+  "generated_at": "2026-11-28 17:13:51",
   "counts": {
-    "completed": 586,
+    "completed": 587,
     "pending": 0,
     "failed": 4,
     "partial": 0
   },
   "items": [
+    {
+      "id": "FqokiRxgFv8",
+      "title": "為什麼 AI 越能幹，資安產業會引來投資新機會？",
+      "url": "https://www.youtube.com/watch?v=FqokiRxgFv8",
+      "duration": 678,
+      "tab": "videos",
+      "playlist_id": null,
+      "playlist_title": null,
+      "playlist_index": null,
+      "availability": null,
+      "transcript_status": "completed",
+      "plain_url": "https://github.com/Business-Unit-for-Video/betterleaf-video2text/blob/main/youtube_channels/betterleaf/plain/betterleaf_FqokiRxgFv8.txt",
+      "timestamps_url": "https://github.com/Business-Unit-for-Video/betterleaf-video2text/blob/main/youtube_channels/betterleaf/with_timestamps/betterleaf_FqokiRxgFv8.txt"
+    },
     {
       "id": "7njfnE-VlC4",
       "title": "下一波 AI 投資看什麼？四大科技巨頭其實早已透露了線索！",
