@@ -1,15 +1,11 @@
 {
   "status": "finished",
-  "note": "one video processed, no more pending",
+  "note": "all items completed",
   "destination": "betterleaf",
   "channel_url": "https://www.youtube.com/@betterleaf",
   "include_members": false,
   "queue_total": 591,
-  "queue_index": 1,
-  "updated_at": 1795886311,
-  "updated_at_readable": "2026-11-28 17:18:31",
-  "current_video_id": "FqokiRxgFv8",
-  "current_title": "為什麼 AI 越能幹，資安產業會引來投資新機會？",
-  "current_url": "https://www.youtube.com/watch?v=FqokiRxgFv8",
-  "current_tab": "videos"
+  "queue_index": 591,
+  "updated_at": 1795939205,
+  "updated_at_readable": "2026-11-29 08:00:05"
 }
